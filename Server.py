@@ -4,14 +4,14 @@ from email.utils import parsedate_to_datetime
 
 # 카테고리별 RSS 주소야. 나중에 다른 뉴스 회사 주소로 바꿔도 돼.
 RSS = {
-    "정치": "https://news.google.com/rss/search?q=정치&hl=ko&gl=KR&ceid=KR:ko",
-    "사회": "https://news.google.com/rss/search?q=사회&hl=ko&gl=KR&ceid=KR:ko",
-    "경제": "https://news.google.com/rss/search?q=경제&hl=ko&gl=KR&ceid=KR:ko",
-    "국제": "https://news.google.com/rss/search?q=국제&hl=ko&gl=KR&ceid=KR:ko",
-    "문화·연예": "https://news.google.com/rss/search?q=연예&hl=ko&gl=KR&ceid=KR:ko",
-    "스포츠": "https://news.google.com/rss/search?q=스포츠&hl=ko&gl=KR&ceid=KR:ko",
-    "과학·IT": "https://news.google.com/rss/search?q=과학 IT&hl=ko&gl=KR&ceid=KR:ko",
-    "생활": "https://news.google.com/rss/search?q=생활&hl=ko&gl=KR&ceid=KR:ko",
+"정치": "https://www.yna.co.kr/rss/politics.xml",
+"사회": "https://www.yna.co.kr/rss/society.xml",
+"경제": "https://www.yna.co.kr/rss/economy.xml",
+"국제": "https://www.yna.co.kr/rss/international.xml",
+"문화·연예": "https://www.yna.co.kr/rss/entertainment.xml",
+"스포츠": "https://www.yna.co.kr/rss/sports.xml",
+"과학·IT": "https://www.hani.co.kr/rss/science/",
+"생활": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=08&plink=RSSREADER",
 }
 
 def get_news():
