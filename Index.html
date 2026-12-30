@@ -1,6 +1,6 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>뉴스톡톡</title>
 <style>body{font-family:sans-serif;margin:0;background:#f5f7fb;color:#111}header{background:#2563eb;color:#fff;padding:18px}main{max-width:900px;margin:auto;padding:14px}button{padding:9px 13px;border:0;border-radius:20px;background:#e5e7eb;margin:3px;cursor:pointer}button.on{background:#2563eb;color:#fff}.card{background:#fff;border-radius:14px;padding:15px;margin:10px 0;box-shadow:0 2px 8px #0001}.meta{color:#666;font-size:13px}a{color:#2563eb;font-weight:bold}input{width:100%;padding:12px;border-radius:12px;border:1px solid #ccc;box-sizing:border-box}</style></head>
-<body><header><h1>뉴스톡톡</h1><div id="today"></div><div id="status">뉴스 가져오는 중이야</div></header>
+<body><header><h1>뉴스톡톡</h1><div id="today"></div><div id="loadmsg">뉴스 가져오는 중이야</div></header>
 <main><input id="q" placeholder="뉴스 검색해줘"><div id="cats"></div><div id="list"></div></main>
 <script>
 const CATS=["전체","정치","사회","경제","국제","문화·연예","스포츠","과학·IT","생활"];
@@ -12,6 +12,6 @@ function draw(){CATS.forEach(c=>document.getElementById("b-"+c).className=c==cat
 let a=articles.filter(x=>(cat=="전체"||x.category==cat)&&(x.title+x.summary).includes(q.value));
 list.innerHTML=a.length?a.map(x=>`<div class="card"><div class="meta">${x.category} · 중요도 ${"★".repeat(x.importance||1)} · ${new Date(x.date).toLocaleString("ko-KR")}</div><h3>${x.title}</h3><p>${x.summary||""}</p><a href="${x.url}" target="_blank">원문 보기</a></div>`).join(""):"<div class=card>뉴스가 없어</div>"}
 q.oninput=draw;
-async function load(){try{let r=await fetch("/news");let j=await r.json();articles=(j.articles||[]).filter(x=>x.title&&x.date&&x.url);status.textContent="마지막으로 가져온 시간: "+new Date().toLocaleString("ko-KR");draw()}catch(e){status.textContent="서버 연결 실패야"}}
+async function load(){try{let r=await fetch("/news");let j=await r.json();articles=(j.articles||[]).filter(x=>x.title&&x.date&&x.url);loadmsg.textContent="마지막으로 가져온 시간: "+new Date().toLocaleString("ko-KR");draw()}catch(e){loadmsg.textContent="서버 연결 실패야"}}
 load();setInterval(load,5*60*1000);
 </script></body></html>
