@@ -58,10 +58,12 @@ class Handler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(body)
         else:
+            body = open("Index.html", "rb").read()
             self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Access-Control-Allow-Origin", "*")
             self.end_headers()
-            self.wfile.write("뉴스톡톡 서버 살아 있어".encode("utf-8"))
+            self.wfile.write(body)
 
 port = int(os.environ.get("PORT", "8000"))
 print("서버 켜졌어", port)
