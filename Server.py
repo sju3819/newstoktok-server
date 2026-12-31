@@ -40,7 +40,7 @@ def get_news():
                     "date": date,
                     "category": category,
                     "url": link,
-                    "importance": 5 - count if count < 5 else 1,
+                    "importance": 5 - count // 2,
                 })
                 count += 1
                 if count >= 10:
