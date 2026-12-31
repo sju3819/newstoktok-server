@@ -10,7 +10,7 @@ RSS = {
 "국제": "https://www.yna.co.kr/rss/international.xml",
 "문화·연예": "https://www.yna.co.kr/rss/entertainment.xml",
 "스포츠": "https://www.yna.co.kr/rss/sports.xml",
-"과학·IT": "https://news.google.com/rss/search?q=%EA%B3%BC%ED%95%99+IT&hl=ko&gl=KR&ceid=KR:ko",
+"과학·IT": "https://rss.etnews.com/Section901.xml",
 "생활": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=08&plink=RSSREADER",
 }
 
