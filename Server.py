@@ -12,6 +12,7 @@ RSS = {
 "스포츠": "https://www.yna.co.kr/rss/sports.xml",
 "과학·IT": "https://rss.etnews.com/Section901.xml",
 "생활": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=08&plink=RSSREADER",
+"울주군": "https://news.google.com/rss/search?q=%EC%9A%B8%EC%A3%BC%EA%B5%B0&hl=ko&gl=KR&ceid=KR:ko",
 }
 
 def get_news():
