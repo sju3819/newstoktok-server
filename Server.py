@@ -43,7 +43,7 @@ def get_news():
                     "importance": 5 - count if count < 5 else 1,
                 })
                 count += 1
-                if count >= 5:
+                if count >= 10:
                     break
         except Exception as e:
             print(category, "실패", e)
